@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+[My name is Stephanie Cuevas and in Mechanical Engineering, I am passionate about sustainable automotive design, more specifically power optimization and engine design. Im my free time I play the violin, love going on hikes, and love everything Formula One. ]
