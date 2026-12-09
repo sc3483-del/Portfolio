@@ -24,6 +24,6 @@ technologies:
   - Autodesk Fusion
 
 featured: true
-image: "/assets/images/Bridging.pdf"
+image: "/assets/images/bridge_project_all_pages_long.png
 imagealt: "CAD drawing of the final Pratt bridge design with circular ASTM A709 steel cross-sections."
 ---
