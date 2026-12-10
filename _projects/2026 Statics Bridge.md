@@ -2,7 +2,7 @@
 layout: project
 title: "Statics Bridge Project"
 description: >
-  For a class, we were asked to CAD a complex object designed to sustain
+  For a class, we were asked to create a simple brdige designed to sustain
   a 30 kN force load distributed over two trusses. The design requirements
   included a bridge span of 12 m, a truss height between 2.0–3.0 m, a
   minimum F.O.S. of 2.0, a maximum allowable vertical deflection of
